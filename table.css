@@ -1,0 +1,30 @@
+body{
+    font-family: monospace;
+    font-weight: bold;
+    text-align: center;
+}
+
+table{
+    border-collapse: collapse;
+    width: 800px;
+}
+
+th,tr{
+    border: 1px solid black;
+    padding: 10px 0px 10px 0px;
+}
+td{
+  border: 1px solid black;
+  padding: 10px 0px 10px 0px;
+}
+.green{
+    background-color: lightgreen;
+}
+.yellow{
+    background-color: yellow;
+
+}
+.violet{
+    background-color: lightblue;
+
+}
